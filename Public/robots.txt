@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /saved.php
+Disallow: /report.php
